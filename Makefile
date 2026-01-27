@@ -157,7 +157,8 @@ application/chassis/chassis.c \
 application/shoot/shoot.c \
 application/cmd/robot_cmd.c \
 application/vision/vision.c \
-application/robot.c
+application/robot.c \
+application/test_forward.c \
 
 # ASM sources
 ASM_SOURCES =  \
