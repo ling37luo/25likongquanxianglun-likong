@@ -707,8 +707,8 @@ void RobotCMDTask()
     VisionControl();
     if (switch_is_mid(rc_data[TEMP].rc.switch_left)||switch_is_down(rc_data[TEMP].rc.switch_left)) 
     {
-        //RemoteControlSet();
-        VisionControl();
+        RemoteControlSet();
+        //VisionControl();
     }
     // //左上 视觉
     else if (switch_is_up(rc_data[TEMP].rc.switch_left)) 

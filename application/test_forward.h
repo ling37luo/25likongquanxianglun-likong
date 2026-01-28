@@ -7,4 +7,16 @@
  */
 void TestForwardTask();
 
+/**
+ * @brief 调试程序：打印遥控器数据
+ * 
+ */
+void DebugRCTask();
+
+/**
+ * @brief 检查遥控器在线状态
+ * 
+ */
+void CheckRCOnlineStatus();
+
 #endif // TEST_FORWARD_H

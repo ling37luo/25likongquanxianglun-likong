@@ -19,8 +19,8 @@
 #include "robot_cmd.h"
 #endif
 
-// 添加测试程序的头文件
-#include "test_forward.h"
+// 移除测试程序的头文件
+// #include "test_forward.h"
 
 
 void RobotInit()
@@ -57,9 +57,9 @@ void RobotTask()
 #endif
 
 #if defined(ONE_BOARD) || defined(CHASSIS_BOARD)
-    // 使用测试程序替代原来的底盘任务
-    TestForwardTask();
-    // ChassisTask(); // 注释掉原始的底盘任务
+    // 恢复使用原始的底盘任务
+    ChassisTask(); 
+    // TestForwardTask(); // 注释掉测试任务
 #endif
 
 }
